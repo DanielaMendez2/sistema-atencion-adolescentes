@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+*.pdf
+*.exe
+*.log
+*.json
+.env*
+.venv/
+venv/
+build/
+dist/
+database/
+pdf/
+img/
