@@ -89,19 +89,3 @@ python -m pip install -r requirements.txt
 ```bash
 python main.py
 ```
-
-## Versión de demostración
-
-Esta versión fue adaptada con fines de demostración y portafolio profesional.
-
-Los nombres de médicos, responsables y referencias institucionales fueron reemplazados por datos ficticios. La base de datos utilizada por esta versión es independiente del entorno original.
-
-No se incluyen registros clínicos reales. Este proyecto debe utilizarse únicamente con datos de demostración.
-
-## Autora
-
-**Daniela Abigail Méndez Rodríguez**  
-Ingeniería en Sistemas y Redes Informáticas  
-Universidad Gerardo Barrios | El Salvador
-
-[Perfil de GitHub](https://github.com/DanielaMendez2)
